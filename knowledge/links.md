@@ -6,6 +6,7 @@ Newest first. Entry format:
     - URL:
     - Date:
     - Topic:
+    - Status:
     - Summary:
     - Lessons:
 
